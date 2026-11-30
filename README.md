@@ -1,2 +1,8 @@
-# Mytharium
-Arabic RTL offline-first PWA. Publish root directory to GitHub Pages (public repository, main branch / root). No build step. All assets local. On iOS open HTTPS URL in Safari and Add to Home Screen. Keep apple-touch-icon and manifest icons unchanged. The regional concept illustrations are generated art, cropped from one contact sheet at original resolution (358×358); no official game images. The original icon is vector-designed and exported to 1024/512/192/180 PNG. Data: 29 mythology traditions and 8 history/space sections, 236 Arabic cards. Introductory selection, not exhaustive. Source links are general references. Videos require network and are supplemental; titles/descriptions checked, not watched. Reading progress and favorites stored locally; export/import backup supported. No backend. Test local with `python -m http.server 8000` from project directory. Do not change content, design or icon.
+# Mytharium v1.2
+
+تحديث محتوى مكتوب: 37 فصلًا مترابطًا بالعربية، 236 بطاقة موجودة مسبقًا، جداول لجميع الأقسام و6 جداول مقارنة إضافية. الصور والأيقونات وبيانات القراءة كما هي. 4 فيديوهات عربية اختيارية في 3 أقسام؛ تم التحقق من العناوين والأوصاف لا من المشاهدة الكاملة. لا توجد روابط لمواقع قراءة خارجية.
+
+## GitHub Pages
+حدّث المستودع نفسه على نفس المسار، وارفع جميع الملفات بما فيها .nojekyll. فعّل HTTPS. حافظ على مفتاح localStorage ومسار التطبيق. اختبر التحديث والتثبيت على iOS والأوفلاين بعد اكتمال التحميل. لا تعدّل المحتوى أو التصميم أو الأيقونة.
+
+المحتوى موسوعي تمهيدي موسع، وليس حصرًا لجميع الروايات أو تحقيقًا أكاديميًا لكل فقرة.
